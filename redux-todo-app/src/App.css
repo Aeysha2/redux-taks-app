@@ -1,0 +1,76 @@
+.App {
+  text-align: center;
+  
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-image: url('./images/bacg.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.filter-buttons button {
+  padding: 10px 10px;
+  margin-right: 5px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #ccc;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.filter-buttons button:hover {
+  opacity: 0.8;
+}
+
+.filter-buttons button.all.active {
+  background-color: #007BFF; 
+}
+
+.filter-buttons button.done.active {
+  background-color: #28a745; 
+}
+
+.filter-buttons button.not.active {
+  background-color: #dc3545; 
+}
+
